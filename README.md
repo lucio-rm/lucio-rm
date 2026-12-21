@@ -4,7 +4,7 @@ Computer Engineering @ UBA (FIUBA) · C++20, Computational Geometry, Algorithms 
 
 <p>
   <a href="https://www.linkedin.com/in/lucioromerom"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin-white&logoColor=fff" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://lucio-rm.github.io/visualtda"><img src="https://img.shields.io/badge/VisualTDA-1B365D?style=flat-square&logo=githubpages&logoColor=white" alt="VisualTDA" /></a>&nbsp;&nbsp;
+  <a href="https://lucio-rm.github.io/visualtda"><img src="https://shields.io" alt="VisualTDA" /></a>&nbsp;&nbsp;
   <a href="mailto:lucioromeromascaro@gmail.com"><img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
