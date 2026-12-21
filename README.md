@@ -12,10 +12,10 @@ Computer Engineering @ UBA (FIUBA) · C++20, Computational Geometry, Algorithms 
 
 | Project | Focus & Verified Highlights | Stack |
 | :--- | :--- | :--- |
-| [spatial-sim-cpp](https://github.com/lucio-rm/spatial-sim-cpp) | Real2Sim computational geometry & occlusion engine. Contiguous SoA .ply parser, binned-SAH BVH (Wald 2007), cache-aligned traversal, PCA normals & 500-sphere Polyscope demo; differentially verified under ASan/UBSan. | C++20 · CMake · OpenMP · GoogleTest · perf |
-| [layered-triangular-sssp](https://github.com/lucio-rm/layered-triangular-sssp) | Exact decoupled two-pass L/R DP in Θ(N) for shortest simple paths with arbitrary weights on triangular digraphs + NP-hardness boundary; 4-bit packed predecessor flags verified 1,135/1,135 against exhaustive DFS oracle. | C++20 · Python · LaTeX |
-| [algorithm-theory](https://github.com/lucio-rm/algorithm-theory) | Structured knowledge graph and offline study atlas of Theoretical Computer Science and algorithm design, mapping concept dependencies across 27 branches with lecture decks, zero-dependency Python reference implementations, verified exercises, and primary literature. | Python (stdlib) · HTML5/JS · SVG · unittest |
-| [visualtda](https://github.com/lucio-rm/visualtda) | Published web platform for studying algorithm design (~40 classic problems) with in-browser Python validators via Pyodide and automated CI checks on GitHub Pages — [lucio-rm.github.io/visualtda](https://lucio-rm.github.io/visualtda). | TypeScript · Python · Pyodide · GitHub Actions |
+| [spatial-sim-cpp](https://github.com/lucio-rm/spatial-sim-cpp) | Real2Sim computational geometry, occlusion & physics engine. Contiguous SoA .ply point-cloud parser, binned-SAH BVH (Wald 2007), cache-aligned front-to-back traversal, OpenMP batch parallelism, PCA normals, depth occlusion & 500-sphere Polyscope demo; differentially verified under ASan/UBSan. | C++20 · CMake · OpenMP · GoogleTest · perf |
+| [layered-triangular-sssp](https://github.com/lucio-rm/layered-triangular-sssp) | Exact decoupled two-pass L/R DP in Θ(N) for minimum-weight simple paths under arbitrary (including negative) weights on layered triangular digraphs + NP-hardness boundary; 4-bit packed predecessor flags (0.5N bytes) & O(n) run-length paths verified 1,135/1,135 against exhaustive DFS oracle and 500/500 float instances, benchmarked in C++20 against Dijkstra and Dial. | C++20 · Python · LaTeX |
+| [visualtda](https://github.com/lucio-rm/visualtda) | Published web platform for learning algorithm design (~40 classic problems) with in-browser Python validators via Pyodide and automated CI checks on GitHub Pages — [lucio-rm.github.io/visualtda](https://lucio-rm.github.io/visualtda). | TypeScript · Python · Pyodide · GitHub Actions |
+| [algorithm-theory](https://github.com/lucio-rm/algorithm-theory) | Theoretical CS & Algorithms study archive: concept dependency graph, offline HTML lecture decks, FIUBA coursework, and zero-dependency Python reference implementations. | Python (stdlib) · HTML5/JS · SVG · unittest |
 
 ### Technical Stack
 
@@ -25,8 +25,8 @@ Computer Engineering @ UBA (FIUBA) · C++20, Computational Geometry, Algorithms 
 
 ### Currently Building
 
-- Profiling and benchmarking **spatial-sim-cpp** (cache-line-aligned BVH traversal & OpenMP batch ray/k-NN queries).
-- Single-core C++20 benchmarks for **layered-triangular-sssp** against binary-heap Dijkstra and Dial's algorithm.
+- Scaling **spatial-sim-cpp** with Voxel Hashing / SDF, GJK/EPA convex collisions, and incremental spatial updates for dynamic 3D scenes.
+- Investigating structured subcases of **(min, +)-convolution** and fine-grained complexity bounds in C++20.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucio-rm/lucio-rm/output/github-snake-dark.svg" />
