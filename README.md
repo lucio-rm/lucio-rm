@@ -31,14 +31,14 @@ Computer Engineering @ **UBA (FIUBA)** · **C++20, Computational Geometry, Algor
 <!-- Si dejás ambas comentadas = versión Full Minimalista (solo mapa nativo) -->
 <!-- ===================================================================== -->
 
-<!-- OPCIÓN A: Snake animado (requiere correr .github/workflows/snake.yml)
+<!-- OPCIÓN A: Snake animado (requiere correr .github/workflows/snake.yml) -->
 <br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucio-rm/lucio-rm/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucio-rm/lucio-rm/output/github-snake.svg" />
   <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/lucio-rm/lucio-rm/output/github-snake.svg" />
 </picture>
--->
+
 
 <!-- OPCIÓN B: Calendario Isométrico 3D (requiere correr .github/workflows/metrics.yml)
 <br>
